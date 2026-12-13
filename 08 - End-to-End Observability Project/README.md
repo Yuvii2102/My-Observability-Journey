@@ -1,6 +1,6 @@
 # End-to-End Observability Project
 
-## 1. Introductio
+## 1. Introduction
 
 In this project, I learned how to monitor a complete application using different observability tools.
 
